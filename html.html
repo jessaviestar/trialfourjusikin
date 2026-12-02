@@ -1,0 +1,119 @@
+<div class="brand" data-template-id="brand-title">JUS IKIN.</div>
+<nav class="nav" aria-label="Navigasi utama">
+ <div><button class="pill" data-view="beranda" aria-label="Beranda"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg></button><button class="pill" data-view="menu">☰ Menu</button></div>
+ <div><button class="pill" data-view="pesanan">Pesanan (<b id="cc">0</b>)</button><button class="pill" data-view="pembayaran">Pembayaran</button></div>
+</nav>
+<main>
+<!-- HOME -->
+<section id="beranda" class="view">
+ <div class="hero">
+  <span class="wm l" aria-hidden="true">JUS</span><span class="wm r" aria-hidden="true">IKIN</span><span class="wm t" aria-hidden="true">JUS</span><span class="wm b" aria-hidden="true">IKIN</span>
+  <div class="in">
+   <div class="txt">
+    <h1 data-template-id="hero-title">Segarnya bikin hari lebih enak.</h1>
+    <span class="tag" data-template-id="hero-eyebrow">Segar dari buah pilihan • Sejak 2020</span>
+    <p data-template-id="hero-copy"><b>Jus buah</b> dan <b>sop buah</b> untuk menemani aktivitas Anda. Diracik dari buah segar, disajikan dengan sepenuh hati.</p>
+    <button class="btn" data-go="menu" data-template-id="hero-order-button">PESAN SEKARANG</button>
+   </div>
+   <img class="big" data-template-id="hero-photo" src="canva://MAHY_tFmw6o/1" alt="Aneka minuman buah segar">
+  </div>
+ </div>
+ <div class="cats"><h2>Menu</h2><span class="q">Lagi mood apa hari ini?</span>
+  <div class="catrow">
+   <button class="cat" data-cat="Jus Buah"><img data-template-id="cat-img-1" src="https://res.cloudinary.com/qkxk1gwe/image/upload/v1796200015/Jus_Mangga.jpg" alt=""><span>JUS BUAH</span></button>
+   <button class="cat" data-cat="Sop Buah"><img data-template-id="cat-img-2" src="https://res.cloudinary.com/eejc9plz/image/upload/f_auto,q_auto/sopbuah" alt=""><span>SOP BUAH</span></button>
+   <button class="cat" data-cat="Jus Mix"><img data-template-id="cat-img-3" src="https://res.cloudinary.com/qkxk1gwe/image/upload/v1796207452/Jus_Pisang_mix_Stroberi.jpg" alt=""><span>MIX JUICE</span></button>
+  </div></div>
+ <div class="favwrap"><div class="fav"><div>✨ Our Favourites</div><h2>KENALAN SAMA ANDALAN KAMI!</h2><div class="hint">siapa tahu jadi favoritmu juga~</div>
+  <div class="car"><button class="arrow" id="fprev" aria-label="Sebelumnya">‹</button><div class="vp" id="fvp"><div class="trk" id="ftrack"></div></div><button class="arrow" id="fnext" aria-label="Berikutnya">›</button></div></div></div>
+ <div class="infowrap"><div class="info">
+  <div><h3>Pembayaran</h3><span class="chip">Tunai &amp; Non-tunai</span></div>
+  <div><h3 class="big">JAM OPERASI</h3><span class="clock">🕖 07:00–21:00</span></div>
+  <div><h3>Pemesanan</h3><span class="chip">Delivery / Dine in / Take away</span></div>
+ </div></div>
+ <div class="story" id="story"><div class="glass">
+  <p data-template-id="story-copy">Berawal dari usaha rumahan “Jus Alpukat” yang dirintis sepasang suami istri pada tahun 2020, Jus Ikin hadir dengan komitmen menghadirkan kesegaran buah pilihan langsung dari Pasar Kramat Jati.</p>
+  <p data-template-id="story-copy-two" style="margin:0">Dikenal luas dari mulut ke mulut di kawasan Bekasi dan Kelapa Gading, racikan jus mangga dan alpukat kami kini menjadi favorit mahasiswa serta pekerja, dan siap dipesan dengan praktis melalui Gojek dan Grab.</p></div></div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="view" hidden>
+ <div class="mwrap">
+  <aside class="side"><div class="sideIn"><h1>Menu</h1><span class="q">Lagi mood apa hari ini?</span><div id="acc"></div></div></aside>
+  <div class="mmain">
+   <input id="q" class="search" type="search" placeholder="Cari menu…" aria-label="Cari menu">
+   <h2 id="mtitle">Jus Buah</h2><div class="chips" id="chips"></div><div id="pgrid"></div>
+  </div>
+ </div>
+</section>
+
+<!-- PESANAN -->
+<section id="pesanan" class="view" hidden><div class="wrap">
+ <h1 class="t" data-template-id="order-title">Pemesanan</h1><p class="sub">Periksa pilihan Anda sebelum melanjutkan.</p>
+ <div class="two">
+  <div class="card"><div id="cart-items"></div>
+   <div id="empty" style="text-align:center;padding:30px 0"><p>Keranjang masih kosong. Yuk, pilih minuman segar!</p><button class="btn" data-go="menu">Jelajahi Menu</button></div></div>
+  <div class="card">
+   <label class="l" for="notes">Catatan pesanan</label><textarea id="notes" class="field" rows="3" maxlength="300" placeholder="Contoh: tanpa es"></textarea>
+   <fieldset style="margin-top:18px"><legend>Cara menerima pesanan</legend>
+    <div class="seg" id="seg">
+     <label><input type="radio" name="delivery" value="Diantar langsung dari Jus Ikin" checked><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6" cy="17.5" r="1.7"/><circle cx="16.5" cy="17.5" r="1.7"/><path d="M0 9h4M1 12h3"/></svg>DELIVERY</label>
+     <label><input type="radio" name="delivery" value="Dine in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 1-3 4-3 7h3v11V3z"/></svg>DINE IN</label>
+     <label><input type="radio" name="delivery" value="Take away"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 13H6zM9 8V5a3 3 0 0 1 6 0v3"/></svg>TAKE AWAY</label>
+    </div></fieldset>
+   <p class="muted" id="dnote" style="margin:0 0 14px">Delivery diantar langsung dari Jus Ikin dengan ongkir Rp5.000.</p>
+   <div class="tot" style="border-top:1px solid #cfdcc0">
+    <div><span>Subtotal</span><b id="sub">Rp0</b></div><div><span>Biaya layanan</span><b>Rp0</b></div><div><span>Ongkir</span><b id="fee">Rp0</b></div>
+    <div style="border-top:1px solid #cfdcc0"><b>Total</b><b id="tot">Rp0</b></div></div>
+   <button class="btn w" id="gocheck">Lanjut ke Pembayaran</button><p id="cerr" class="err" role="alert" hidden></p>
+  </div>
+ </div>
+</div></section>
+
+<!-- PEMBAYARAN -->
+<section id="pembayaran" class="view" hidden><div class="wrap">
+ <h1 class="t">Pembayaran</h1><p class="sub">Kirim permintaan pesanan Anda di sini.</p>
+ <div id="paygrid" class="qris">
+  <div class="card" id="qrcard"><h2 style="margin:0;font-size:1.3rem">Bayar dengan QRIS</h2>
+   <img data-template-id="qris-payment-photo" src="https://res.cloudinary.com/eejc9plz/image/upload/f_auto,q_auto/Screenshot_2026-11-29_at_13.08.50" alt="Kode QRIS Jus Ikin untuk pembayaran">
+   <p class="muted" style="text-align:center;margin:0">Pindai kode QRIS untuk metode pembayaran menggunakan QRIS</p></div>
+  <form class="card" id="payform" novalidate>
+   <label class="l" for="nm">Nama pemesan</label><input id="nm" class="field" maxlength="80" autocomplete="name" placeholder="Nama Anda">
+   <label class="l" for="ph" style="margin-top:18px">Nomor telepon</label><input id="ph" class="field" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xxxxxxxxxx">
+   <fieldset style="margin-top:20px"><legend>Pembayaran</legend>
+    <label style="display:block;padding:6px 0"><input type="radio" name="payment" value="QRIS" checked> QRIS</label>
+    <label style="display:block;padding:6px 0"><input type="radio" name="payment" value="Tunai saat ambil"> Tunai saat ambil</label>
+    <label style="display:block;padding:6px 0"><input type="radio" name="payment" value="Transfer rekening"> Transfer rekening</label>
+    <div id="bank" hidden style="background:#f1f4e9;border-radius:12px;padding:12px;margin-top:6px"><b style="font-size:.9rem">Rekening demo (contoh, bukan rekening pembayaran nyata)</b>
+     <label style="display:block;padding:4px 0"><input type="radio" name="bank_account" value="BCA · 1234567890 · Jus Ikin (Demo)"> BCA · 1234567890 · Jus Ikin (Demo)</label>
+     <label style="display:block;padding:4px 0"><input type="radio" name="bank_account" value="BRI · 0987654321 · Jus Ikin (Demo)"> BRI · 0987654321 · Jus Ikin (Demo)</label>
+     <label style="display:block;padding:4px 0"><input type="radio" name="bank_account" value="Mandiri · 1122334455 · Jus Ikin (Demo)"> Mandiri · 1122334455 · Jus Ikin (Demo)</label></div></fieldset>
+   <p id="perr" class="err" role="alert" hidden></p>
+   <button class="btn w" type="submit" style="margin-top:14px">Kirim Permintaan Pesanan</button>
+  </form>
+  <aside class="card" id="sumcard"><h2 style="margin:0 0 12px;font-size:1.6rem">Ringkasan pesanan</h2><div id="sitems"></div>
+   <div style="border-top:1px solid #cfdcc0;margin-top:14px;padding-top:12px;display:flex;justify-content:space-between"><b>Total</b><b id="stot">Rp0</b></div>
+   <p class="muted" style="text-align:center;margin-top:18px">Belum dibayar. Metode pembayaran akan dikonfirmasi oleh kedai.</p></aside>
+ </div>
+ <div id="conf" class="card" hidden style="max-width:560px;margin:auto;text-align:center"><h2>Permintaan pesanan terkirim!</h2>
+  <p>Permintaan Anda berhasil dicatat. Kedai akan mengonfirmasi ketersediaan, pengambilan, dan pembayaran; ini bukan konfirmasi pembayaran.</p>
+  <p id="onum" style="font-weight:800"></p><p>Simpan nomor pesanan Anda saat menghubungi kedai.</p>
+  <button class="btn" data-go="game">Main sambil Menunggu</button></div>
+</div></section>
+
+<!-- GAME -->
+<section id="game" class="view" hidden><div class="wrap" style="max-width:720px">
+ <h1 class="t">Tangkap Buah</h1><p class="sub">Geser untuk membelah buah, hindari bom, kumpulkan skor dalam 30 detik!</p>
+ <div style="display:flex;justify-content:space-between;font-weight:800;margin-bottom:12px"><span>Skor: <span id="score">0</span></span><span>Waktu: <span id="timer">30</span> detik</span><span>Nyawa: <span id="lives">3</span></span></div>
+ <div id="gf" class="field-g"><div id="fl" style="position:absolute;inset:0"></div><p id="gm" style="position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-weight:700;margin:0">Siap bermain? Geser untuk membelah buah!</p></div>
+ <div style="margin-top:18px"><button class="btn" id="sg">Mulai Game</button><button class="btn" id="rg" hidden>Ulangi</button></div>
+</div></section>
+</main>
+
+<footer>
+ <div><h2>Jus Ikin</h2><p>Buah segar, hari yang lebih cerah.</p></div>
+ <div><b>Alamat:</b>Jl. Pondasi No.1, RT.9/RW.2, Kayu Putih, Kec. Pulo Gadung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13210</div>
+ <div><b>Nomor Telepon:</b>081585639478 / 085717932400</div>
+</footer>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+
